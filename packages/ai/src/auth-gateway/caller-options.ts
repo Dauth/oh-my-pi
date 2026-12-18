@@ -69,11 +69,14 @@ const OPTION_TIERS = {
 	kimiApiFormat: "gateway",
 	syntheticApiFormat: "gateway",
 	preferWebsockets: "gateway",
+	deltaTunnel: "gateway",
 	streamFunctionCallArguments: "gateway",
 	maxHttpAttempts: "gateway",
 	maxRetryDelayMs: "gateway",
 	streamFirstEventTimeoutMs: "gateway",
 	streamIdleTimeoutMs: "gateway",
+	// Purely local: the provider-slot queue's grant order, never sent to a server.
+	requestPriority: "client",
 
 	signal: "server",
 	apiKey: "server",
